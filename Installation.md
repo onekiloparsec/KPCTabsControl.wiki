@@ -11,7 +11,7 @@ The easiest way to integrate KPCTabsControl in your project is to use [CocoaPods
     ````
 
 2. In your project directory, run `pod update`
-3. You should now be able to add `#import <KPCTabsControl/KPCTabsControl.h>` to any of your target's source files and begin using MagicalRecord!
+3. You should now be able to add `#import <KPCTabsControl/KPCTabsControl.h>` to any of your target's source files and begin using KPCTabsControl!
 
 ## Manually from source
 
