@@ -17,7 +17,7 @@ The easiest way to integrate KPCTabsControl in your project is to use [CocoaPods
 
 If you don't want to use CocoaPods, you can add KPCTabsControl's source directly to your project.
 
-1. Add MagicalRecord to your project as a Git submodule
+1. Add KPCTabsControl to your project as a Git submodule
 
     ````
     $ cd MyXcodeProjectFolder
