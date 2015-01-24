@@ -1,6 +1,3 @@
-Usage
------
-
 KPCTabsControl is designed for you to use only the `KPCTabsControl` class, and its associated data source methods. Simply place a ````NSView```` in a xib, where you need tabs, change its class to ````KPCTabsControl```` and assign its dataSource property. Then implement the data source methods in your controller.
 
 You can also assign a delegate if you want to play with the editing and the reordering of the tab titles.
